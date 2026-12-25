@@ -75,6 +75,7 @@ Expected: 4/4 compounds predicted, 1/4 in AD; vismione E = 10.3 µM
 If you use this model, please cite the originating study (A. candidus metabolites
 QSAR project; add the manuscript reference here) as well as ChEMBL and the NCI DTP
 as data sources.
+You may contact authors via yurchenkoan@piboc.dvo.ru (Dr. Anton Yurchenko)
 
 ## License
 

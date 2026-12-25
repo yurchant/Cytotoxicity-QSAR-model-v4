@@ -1,0 +1,5 @@
+name,smiles,v4_pred_uM,v4_CI90_lo_uM,v4_CI90_hi_uM,v4_AD_tanimoto5,v4_in_AD,v4_resid_note
+vismione E,COc1cc2cc3c(c(O)c2c(O)c1CC=C(C)C)C(=O)CC(C)(O)C3,10.266945269306515,0.791482372480304,133.180685796712,0.423,True,positive resid = model overestimates potency (see README)
+asperflavinoid C,CC1(C)CCC[C@@]2(C)[C@H]1[C@H](OC(=O)/C=C/C=C/C=O)C=C1CO[C@@H](O)[C@@]12O,8.163942292735982,0.45803632997854155,145.5123740124409,0.307,False,positive resid = model overestimates potency (see README)
+Ustusolate E,CC1(C)CCC[C@@]2(C)[C@H]1[C@H](OC(=O)/C=C/C=C/C=O)C=C1COC(=O)[C@@]12O,6.567714625289905,0.3684802997677761,117.06155098775008,0.305,False,positive resid = model overestimates potency (see README)
+1-acetylpallidopenilline A,CC(=O)OCCC(=O)[C@@H]1[C@H]2CC[C@H](C)[C@@H](O)[C@@H]2C=C[C@@]1(C)O,14.27452065268922,0.8008690921024998,254.42602526852505,0.25,False,positive resid = model overestimates potency (see README)

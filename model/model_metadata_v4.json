@@ -1,0 +1,40 @@
+{
+ "model": "RF+HistGradientBoosting ensemble (scikit-learn)",
+ "endpoint": "MCF-7 cytotoxicity: ChEMBL 72h IC50 + NCI-60 48h GI50 (pIC50/pGI50, -log10 M)",
+ "training_n": 56554,
+ "source": "ChEMBL MCF-7 assays (72h IC50, caps removed, confidence>0); NCI DTP NCI-60 raw screening (MCF7 GI50, 48h) via CellMiner v2.16; + CHNQD-00824 anchor; accessed 2026-11",
+ "features": "2048 Morgan counts (r=2) + 214 RDKit descriptors + [endpoint_GI50, hours_48] flags",
+ "validation": {
+  "RF_v4": {
+   "scaffold_R2": 0.476,
+   "scaffold_RMSE": 0.789
+  },
+  "HistGB_v4": {
+   "scaffold_R2": 0.511,
+   "scaffold_RMSE": 0.761
+  },
+  "Ensemble_v4": {
+   "scaffold_R2": 0.512,
+   "scaffold_RMSE": 0.761,
+   "random_R2": 0.621,
+   "scaffold_R2_ChEMBL72h": 0.548,
+   "scaffold_R2_NCI60GI50": 0.487
+  },
+  "kNN_readacross_baseline": {
+   "scaffold_R2": 0.382,
+   "scaffold_RMSE": 0.856
+  }
+ },
+ "conformal_90_halfwidth_log": {
+  "in_AD": 1.113,
+  "out_AD": 1.251
+ },
+ "applicability_domain": "mean binary Tanimoto (Morgan r=2) to 5 nearest training neighbors >= 0.35",
+ "external_control": "3 experimental values (18.0, 14.3, 13.4 uM) held out, not used in training",
+ "caveats": [
+  "endpoint mixing controlled by flags, not eliminated",
+  "NCI-60 GI50 is 48h SRB; ChEMBL IC50 mostly viability assays",
+  "training skewed toward weak compounds",
+  "predictions are general cytotoxicity, NOT ER-dependent activity"
+ ]
+}
